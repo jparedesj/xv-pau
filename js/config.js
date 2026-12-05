@@ -21,18 +21,19 @@ window.XV_CONFIG = {
   },
 
   evento: {
-    // Formato ISO con zona horaria (-06:00 para Centro de México).
+    // Formato ISO con zona horaria (-06:00 para México / Monterrey).
     // Se usa para la cuenta regresiva en tiempo real y el archivo de calendario (.ics).
-    fechaISO: '2027-05-15T17:30:00-06:00',
-    fechaTexto: 'Sábado 15 de Mayo, 2027',
+    fechaISO: '2027-02-06T18:00:00-06:00',
+    fechaTexto: 'Sábado 6 de Febrero, 2027',
     diaSemana: 'Sábado',
-    diaNumero: '15',
-    mes: 'Mayo',
+    diaNumero: '6',
+    mes: 'Febrero',
     anio: '2027',
-    horaInicioTexto: '17:30 hrs',
-    ciudad: 'Ciudad de México',
+    horaInicioTexto: '18:00 hrs',
+    ciudad: 'Santiago, Nuevo León',
     duracionHoras: 7,
-    ubicacionResumenCalendario: 'Parroquia de Santa Clara y Jardín Palacio de Cristal, Ciudad de México'
+    recepcionResumenPase: 'Las Nubes Eventos · Misa 18:00 / Fiesta 19:00 hrs',
+    ubicacionResumenCalendario: 'Las Nubes Eventos (Capilla Santo Niño de Praga), Carretera Nacional Km. 254, Santiago, Nuevo León'
   },
 
   musica: {
@@ -72,41 +73,41 @@ window.XV_CONFIG = {
   itinerario: {
     eyebrow: 'Capítulo II · El Reloj Encantado',
     titulo: 'Itinerario de la Noche',
-    subtitulo: 'Cada instante fue pensado como un capítulo de ensueño para disfrutar juntos antes y después de la medianoche.',
+    subtitulo: 'Celebraremos la misa y la fiesta en el mismo lugar mágico: Las Nubes Eventos, para disfrutar cada instante sin traslados.',
     momentos: [
       {
-        hora: '17:30 hrs',
+        hora: '18:00 hrs',
         titulo: 'Ceremonia de Acción de Gracias',
-        lugar: 'Parroquia de Santa Clara',
-        descripcion: 'Elevaremos una oración llena de gratitud por estos quince años de vida, amor y bendiciones.',
+        lugar: 'Capilla Santo Niño de Praga · Las Nubes Eventos',
+        descripcion: 'Elevaremos una oración llena de gratitud en la capilla del recinto por estos quince años de vida, amor y bendiciones.',
         icono: 'chapel'
       },
       {
-        hora: '19:30 hrs',
-        titulo: 'Recepción en el Jardín de Cristal',
-        lugar: 'Invernadero Real · Terraza Lunar',
-        descripcion: 'Bienvenida con bebidas de autor, cuarteto de cuerdas en vivo y fotografía en el jardín iluminado.',
+        hora: '19:00 hrs',
+        titulo: 'Inicio de la Fiesta y Recepción',
+        lugar: 'Las Nubes Eventos (en el mismo recinto)',
+        descripcion: 'Al salir de misa pasaremos directamente al salón para la bienvenida, bebidas de autor y fotografías en los jardines.',
         icono: 'sparkle'
       },
       {
-        hora: '20:30 hrs',
+        hora: '20:00 hrs',
         titulo: 'Gran Entrada y Vals Real',
-        lugar: 'Salón de los Cristales',
-        descripcion: 'El momento más esperado: la entrada de Pau, el vals tradicional y un baile mágico bajo las estrellas.',
+        lugar: 'Salón Principal · Las Nubes Eventos',
+        descripcion: 'El momento más esperado: la entrada de Pau, el vals tradicional y un baile mágico bajo los candelabros de cristal.',
         icono: 'crown'
       },
       {
-        hora: '21:30 hrs',
+        hora: '21:00 hrs',
         titulo: 'Cena de Gala & Brindis',
-        lugar: 'Banquete de Medianoche',
-        descripcion: 'Menú de tres tiempos especialmente diseñado para celebrar, brindar y compartir buenos deseos.',
+        lugar: 'Banquete de XV Años',
+        descripcion: 'Menú especialmente diseñado para celebrar, brindar y compartir los mejores deseos con Pau.',
         icono: 'champagne'
       },
       {
-        hora: '22:30 hrs',
+        hora: '22:00 hrs',
         titulo: 'Baile Encantado',
-        lugar: 'Pista Estelar',
-        descripcion: '¡Que comience la fiesta! Música, luces, sorpresas y celebración hasta el amanecer.',
+        lugar: 'Pista Estelar · Las Nubes Eventos',
+        descripcion: '¡Que continúe la celebración! Música, luces, sorpresas y fiesta hasta el amanecer.',
         icono: 'music'
       }
     ]
@@ -114,26 +115,26 @@ window.XV_CONFIG = {
 
   ubicaciones: {
     eyebrow: 'Capítulo III · Escenarios del Cuento',
-    titulo: 'Ceremonia & Recepción',
-    subtitulo: 'Dos escenarios llenos de encanto elegidos para enmarcar esta noche inolvidable.',
+    titulo: 'Ceremonia & Fiesta en un Mismo Lugar',
+    subtitulo: 'La misa y la recepción se celebrarán dentro de Las Nubes Eventos, rodeados de jardines y arquitectura de cuento.',
     lugares: [
       {
-        badge: 'Ceremonia Religiosa',
-        titulo: 'Parroquia de Santa Clara',
-        hora: '17:30 hrs',
-        direccion: 'Av. Paseo de las Palmas 480, Lomas de Chapultepec, Ciudad de México',
-        detalle: 'Te sugerimos llegar 15 minutos antes para disfrutar el cortejo de entrada.',
-        imagen: 'assets/images/venue-church.jpg',
-        mapsUrl: 'https://maps.google.com/?q=Lomas+de+Chapultepec+Ciudad+de+Mexico'
+        badge: 'Misa · 6:00 PM',
+        titulo: 'Capilla Santo Niño de Praga',
+        hora: '18:00 hrs',
+        direccion: 'Dentro de Las Nubes Eventos · Carretera Nacional Km. 254, Col. Los Rodríguez, C.P. 67300, Santiago, N.L.',
+        detalle: 'La iglesia se encuentra dentro de las mismas instalaciones. Te sugerimos llegar 15 minutos antes de la misa.',
+        imagen: 'assets/images/venue-capilla-las-nubes.jpg',
+        mapsUrl: 'https://www.google.com/maps/place/Las+Nubes+Eventos/@25.4672104,-100.176926,17z/data=!3m1!4b1!4m5!3m4!1s0x86629893a4333f81:0xa02d51e7eb0f3ae7!8m2!3d25.4672056!4d-100.1747373'
       },
       {
-        badge: 'Recepción & Gala',
-        titulo: 'Jardín Palacio de Cristal',
-        hora: '19:30 hrs',
-        direccion: 'Calz. del Bosque Encantado 1250, Jardines del Pedregal, Ciudad de México',
-        detalle: 'Contaremos con servicio de valet parking gratuito y recepción en el jardín principal.',
-        imagen: 'assets/images/venue-palace.jpg',
-        mapsUrl: 'https://maps.google.com/?q=Jardines+del+Pedregal+Ciudad+de+Mexico'
+        badge: 'Fiesta · 7:00 PM',
+        titulo: 'Las Nubes Eventos',
+        hora: '19:00 hrs',
+        direccion: 'Carretera Nacional Km. 254, Col. Los Rodríguez, C.P. 67300, Santiago, N.L.',
+        detalle: 'Al terminar la ceremonia religiosa pasaremos directamente al salón en el mismo recinto. Estacionamiento y valet parking en el lugar.',
+        imagen: 'assets/images/venue-salon-las-nubes.jpg',
+        mapsUrl: 'https://www.google.com/maps/place/Las+Nubes+Eventos/@25.4672104,-100.176926,17z/data=!3m1!4b1!4m5!3m4!1s0x86629893a4333f81:0xa02d51e7eb0f3ae7!8m2!3d25.4672056!4d-100.1747373'
       }
     ]
   },
@@ -203,9 +204,9 @@ window.XV_CONFIG = {
         formato: 'normal'
       },
       {
-        src: 'assets/images/venue-palace.jpg',
-        titulo: 'El Invernadero Real',
-        subtitulo: 'Donde bailaremos bajo el cielo estrellado',
+        src: 'assets/images/venue-salon-las-nubes.jpg',
+        titulo: 'Las Nubes Eventos',
+        subtitulo: 'El escenario donde celebraremos esta noche mágica',
         formato: 'normal'
       }
     ]
@@ -236,7 +237,7 @@ window.XV_CONFIG = {
     eyebrow: 'Capítulo VII · Confirmación Real',
     titulo: 'Confirma tu Asistencia',
     subtitulo: 'Nos llenará de alegría saber que nos acompañarás en esta noche de ensueño.',
-    fechaLimite: 'Por favor confirma antes del 20 de Abril, 2027',
+    fechaLimite: 'Por favor confirma antes del 15 de Enero, 2027',
     // Número de WhatsApp en formato internacional SIN signo + ni espacios (ej: 521 + 10 dígitos en México)
     whatsappNumero: '5215512345678',
     maxInvitados: 5,
@@ -246,6 +247,6 @@ window.XV_CONFIG = {
   cierre: {
     frase: '«Y así, entre constelaciones de plata y flores de cristal, comienza el capítulo más brillante de mi vida.»',
     firma: 'Con todo mi cariño, Pau',
-    notaPie: 'XV Años de Paulina · 15 de Mayo, 2027'
+    notaPie: 'XV Años de Paulina · 6 de Febrero, 2027 · Las Nubes Eventos'
   }
 };
