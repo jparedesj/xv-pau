@@ -47,7 +47,7 @@ window.XV_CONFIG = {
   },
 
   imagenes: {
-    portada: 'assets/images/hero-palace.jpg',
+    portada: 'assets/images/hero-pau.jpg',
     retrato: 'assets/images/portrait-pau.jpg'
   },
 
@@ -214,19 +214,12 @@ window.XV_CONFIG = {
 
   regalos: {
     eyebrow: 'Capítulo VI · Detalles con Cariño',
-    titulo: 'Mesa de Regalos',
-    subtitulo: 'Tu presencia y alegría son el mejor regalo que Pau podría recibir. Si deseas tener un detalle adicional, compartimos estas opciones con todo nuestro agradecimiento.',
-    mesa: {
-      etiqueta: 'Tienda Departamental',
-      tienda: 'Liverpool',
-      numeroEvento: '51842907',
-      descripcion: 'Puedes consultar la mesa de regalos en línea o en tienda mencionando el número de evento:',
-      url: 'https://mesaderegalos.liverpool.com.mx/'
-    },
+    titulo: 'Lluvia de Sobres',
+    subtitulo: 'Tu presencia y alegría son el mejor regalo que Pau podría recibir. Si deseas tener un detalle adicional, compartimos esta opción con todo nuestro agradecimiento.',
     sobre: {
-      etiqueta: 'Lluvia de Sobres',
-      titulo: 'Cofre de Cristal & Transferencia',
-      descripcion: 'En la recepción dispondremos de un cofre de cristal para sobres, o si prefieres realizar un detalle por transferencia bancaria:',
+      etiqueta: 'Cofre & Transferencia',
+      titulo: 'Cofre de Cristal & Cuenta CLABE',
+      descripcion: 'En la recepción contaremos con un cofre de cristal para sobres, o si prefieres realizar un detalle mediante transferencia bancaria:',
       banco: 'BBVA México',
       titular: 'Miryam Yedra (XV Pau)',
       clabe: '0121 8001 5842 9012 34'

@@ -205,9 +205,9 @@
       reservedDot.style.background = `linear-gradient(135deg, #eee7ff 0%, ${cfg.vestimenta.colorReservado.hex} 60%, #a58ce8 100%)`;
     }
 
-    // Enlace de mesa de regalos
+    // Enlace de mesa de regalos (si aplica)
     const giftLink = document.getElementById('gift-store-link');
-    if (giftLink && cfg.regalos.mesa.url) {
+    if (giftLink && cfg.regalos.mesa && cfg.regalos.mesa.url) {
       giftLink.href = cfg.regalos.mesa.url;
     }
 
@@ -671,7 +671,7 @@
         }
 
         if (heroImg && !reducedMotion && y < window.innerHeight * 1.25) {
-          heroImg.style.transform = `scale(1.04) translateY(${Math.min(y * 0.16, 120)}px)`;
+          heroImg.style.transform = `translateY(${Math.min(y * 0.14, 90)}px)`;
         }
 
         if (timeline && railFill) {

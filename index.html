@@ -12,10 +12,12 @@
   <meta property="og:description" content="Sábado 6 de Febrero, 2027 · Las Nubes Eventos, Salón Jardín (Misa 6:00 PM · Fiesta 7:00 PM). Abre tu invitación mágica." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jparedesj.github.io/xv-pau/" />
-  <meta property="og:image" content="https://jparedesj.github.io/xv-pau/assets/images/hero-palace.jpg" />
-  <meta property="og:image:width" content="1408" />
-  <meta property="og:image:height" content="768" />
+  <meta property="og:image" content="https://jparedesj.github.io/xv-pau/assets/images/hero-pau.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="770" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://jparedesj.github.io/xv-pau/assets/images/hero-pau.jpg" />
 
   <!-- Tipografía Editorial de Alta Costura y Cuento de Hadas -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -147,7 +149,7 @@
       <a href="#ubicaciones">Ceremonia &amp; Recepción</a>
       <a href="#vestimenta">Código de Vestimenta</a>
       <a href="#galeria">Galería Encantada</a>
-      <a href="#regalos">Mesa de Regalos</a>
+      <a href="#regalos">Lluvia de Sobres</a>
       <a href="#rsvp" class="mobile-drawer__rsvp">Confirmar Asistencia</a>
     </div>
   </header>
@@ -197,7 +199,7 @@
     -------------------------------------------------------------------- -->
     <section id="inicio" class="hero section-dark">
       <div class="hero__backdrop" aria-hidden="true">
-        <img id="hero-bg-img" src="assets/images/hero-palace.jpg" alt="" class="hero__img" />
+        <img id="hero-bg-img" src="assets/images/hero-pau.jpg" alt="" class="hero__img" />
         <div class="hero__vignette"></div>
         <div class="hero__aurora"></div>
       </div>
@@ -221,57 +223,65 @@
       </div>
 
       <div class="hero__content container">
-        <p class="eyebrow eyebrow--light hero-stagger" data-bind="quinceanera.eyebrowPortada">
-          Noche Real · Jardín de Cristal
-        </p>
+        <div class="hero__top">
+          <p class="eyebrow eyebrow--light hero-stagger" data-bind="quinceanera.eyebrowPortada">
+            Noche Real · Jardín de Cristal
+          </p>
 
-        <p class="hero__script hero-stagger" data-bind="quinceanera.tituloPortada">Mis XV Años</p>
+          <p class="hero__script hero-stagger" data-bind="quinceanera.tituloPortada">Mis XV Años</p>
 
-        <h1 class="hero__name hero-stagger" data-bind="quinceanera.nombreCompleto">Paulina</h1>
+          <h1 class="hero__name hero-stagger" data-bind="quinceanera.nombreCompleto">Paulina</h1>
 
-        <div class="hero__nickname-wrap hero-stagger">
-          <span class="ornament-line"></span>
-          <span class="hero__nickname">✦ <span data-bind="quinceanera.apodo">Pau</span> ✦</span>
-          <span class="ornament-line"></span>
-        </div>
-
-        <p class="hero__tagline hero-stagger" data-bind="quinceanera.subtituloPortada">
-          Una noche escrita entre estrellas, música y cristal
-        </p>
-
-        <!-- Placa real de fecha -->
-        <div class="hero__date-plaque hero-stagger" aria-label="Fecha del evento">
-          <div class="date-plaque__side">
-            <span class="date-plaque__label" data-bind="evento.diaSemana">Sábado</span>
-            <span class="date-plaque__sub" data-bind="evento.horaInicioTexto">18:00 hrs</span>
-          </div>
-          <div class="date-plaque__center">
-            <span class="date-plaque__day" data-bind="evento.diaNumero">6</span>
-            <span class="date-plaque__month" data-bind="evento.mes">Febrero</span>
-          </div>
-          <div class="date-plaque__side">
-            <span class="date-plaque__label" data-bind="evento.anio">2027</span>
-            <span class="date-plaque__sub" data-bind="evento.ciudad">Santiago, Nuevo León</span>
+          <div class="hero__nickname-wrap hero-stagger">
+            <span class="ornament-line"></span>
+            <span class="hero__nickname">✦ <span data-bind="quinceanera.apodo">Pau</span> ✦</span>
+            <span class="ornament-line"></span>
           </div>
         </div>
 
-        <div class="hero__actions hero-stagger">
-          <a href="#rsvp" class="btn btn--crystal">
-            <span>Confirmar Asistencia</span>
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6">
-              <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </a>
-          <a href="#cuenta-regresiva" class="btn btn--ghost-light">
-            <span>Comenzar el Cuento</span>
+        <div class="hero__stage-spacer" aria-hidden="true"></div>
+
+        <div class="hero__bottom">
+          <p class="hero__tagline hero-stagger" data-bind="quinceanera.subtituloPortada">
+            Una noche escrita entre estrellas, música y cristal
+          </p>
+
+          <!-- Barra real inferior compacta (fecha + acciones) -->
+          <div class="hero__dock hero-stagger">
+            <div class="hero__date-plaque" aria-label="Fecha del evento">
+              <div class="date-plaque__side">
+                <span class="date-plaque__label" data-bind="evento.diaSemana">Sábado</span>
+                <span class="date-plaque__sub" data-bind="evento.horaInicioTexto">18:00 hrs</span>
+              </div>
+              <div class="date-plaque__center">
+                <span class="date-plaque__day" data-bind="evento.diaNumero">6</span>
+                <span class="date-plaque__month" data-bind="evento.mes">Febrero</span>
+              </div>
+              <div class="date-plaque__side">
+                <span class="date-plaque__label" data-bind="evento.anio">2027</span>
+                <span class="date-plaque__sub" data-bind="evento.ciudad">Santiago, Nuevo León</span>
+              </div>
+            </div>
+
+            <div class="hero__actions">
+              <a href="#rsvp" class="btn btn--crystal">
+                <span>Confirmar Asistencia</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <a href="#cuenta-regresiva" class="btn btn--ghost-light">
+                <span>Comenzar el Cuento</span>
+              </a>
+            </div>
+          </div>
+
+          <a href="#cuenta-regresiva" class="scroll-cue" aria-label="Deslizar hacia la cuenta regresiva">
+            <span class="scroll-cue__text">Desliza para descubrir la historia</span>
+            <span class="scroll-cue__stem" aria-hidden="true"></span>
           </a>
         </div>
       </div>
-
-      <a href="#cuenta-regresiva" class="scroll-cue" aria-label="Deslizar hacia la cuenta regresiva">
-        <span class="scroll-cue__text">Desliza para descubrir la historia</span>
-        <span class="scroll-cue__stem" aria-hidden="true"></span>
-      </a>
     </section>
 
     <!-- -------------------------------------------------------------------
@@ -569,45 +579,13 @@
         <div class="section-header reveal">
           <span class="crystal-emblem" aria-hidden="true">✦ ❖ ✦</span>
           <p class="eyebrow" data-bind="regalos.eyebrow">Capítulo VI · Detalles con Cariño</p>
-          <h2 class="section-title" data-bind="regalos.titulo">Mesa de Regalos</h2>
+          <h2 class="section-title" data-bind="regalos.titulo">Lluvia de Sobres</h2>
           <p class="section-lead" data-bind="regalos.subtitulo"></p>
         </div>
 
-        <div class="gifts-grid">
-          <!-- Mesa departamental -->
-          <article class="gift-card reveal">
-            <div class="gift-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.4">
-                <rect x="6" y="16" width="28" height="18" rx="3" />
-                <path d="M4 12h32v4H4z" />
-                <path d="M20 12v22" />
-                <path d="M20 12c-3.5-5-9-5-9-1.5S15.5 12 20 12zM20 12c3.5-5 9-5 9-1.5S24.5 12 20 12z" />
-              </svg>
-            </div>
-            <p class="gift-card__eyebrow" data-bind="regalos.mesa.etiqueta">Tienda Departamental</p>
-            <h3 class="gift-card__title" data-bind="regalos.mesa.tienda">Liverpool</h3>
-            <p class="gift-card__desc" data-bind="regalos.mesa.descripcion"></p>
-
-            <div class="copy-box">
-              <div>
-                <span class="copy-box__label">Número de Evento</span>
-                <strong class="copy-box__value" id="gift-event-number" data-bind="regalos.mesa.numeroEvento">51842907</strong>
-              </div>
-              <button type="button" class="copy-chip" data-copy-target="gift-event-number" data-copy-label="Número de evento">
-                Copiar
-              </button>
-            </div>
-
-            <a id="gift-store-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--amethyst btn--full">
-              <span>Ir a la Mesa de Regalos</span>
-              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6">
-                <path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
-              </svg>
-            </a>
-          </article>
-
+        <div class="gifts-grid gifts-grid--single">
           <!-- Lluvia de sobres / Transferencia -->
-          <article class="gift-card reveal">
+          <article class="gift-card gift-card--featured reveal">
             <div class="gift-card__icon" aria-hidden="true">
               <svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.4">
                 <rect x="5" y="10" width="30" height="20" rx="3" />
@@ -615,8 +593,8 @@
                 <path d="M20 4l1.2 2.8L24 8l-2.8 1.2L20 12l-1.2-2.8L16 8l2.8-1.2L20 4z" fill="currentColor" stroke="none" />
               </svg>
             </div>
-            <p class="gift-card__eyebrow" data-bind="regalos.sobre.etiqueta">Lluvia de Sobres</p>
-            <h3 class="gift-card__title" data-bind="regalos.sobre.titulo">Cofre de Cristal &amp; Transferencia</h3>
+            <p class="gift-card__eyebrow" data-bind="regalos.sobre.etiqueta">Cofre &amp; Transferencia</p>
+            <h3 class="gift-card__title" data-bind="regalos.sobre.titulo">Cofre de Cristal &amp; Cuenta CLABE</h3>
             <p class="gift-card__desc" data-bind="regalos.sobre.descripcion"></p>
 
             <div class="bank-meta">
