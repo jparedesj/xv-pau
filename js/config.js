@@ -32,8 +32,8 @@ window.XV_CONFIG = {
     horaInicioTexto: '18:00 hrs',
     ciudad: 'Santiago, Nuevo León',
     duracionHoras: 7,
-    recepcionResumenPase: 'Las Nubes Eventos · Misa 18:00 / Fiesta 19:00 hrs',
-    ubicacionResumenCalendario: 'Las Nubes Eventos (Capilla Santo Niño de Praga), Carretera Nacional Km. 254, Santiago, Nuevo León'
+    recepcionResumenPase: 'Las Nubes Eventos · Salón Jardín (Misa 18:00 / Fiesta 19:00 hrs)',
+    ubicacionResumenCalendario: 'Las Nubes Eventos · Capilla Santo Niño de Praga y Salón Jardín, Carretera Nacional Km. 254, Santiago, Nuevo León'
   },
 
   musica: {
@@ -85,28 +85,28 @@ window.XV_CONFIG = {
       {
         hora: '19:00 hrs',
         titulo: 'Inicio de la Fiesta y Recepción',
-        lugar: 'Las Nubes Eventos (en el mismo recinto)',
-        descripcion: 'Al salir de misa pasaremos directamente al salón para la bienvenida, bebidas de autor y fotografías en los jardines.',
+        lugar: 'Salón Jardín · Las Nubes Eventos (mismo recinto)',
+        descripcion: 'Al salir de misa pasaremos directamente al Salón Jardín para la bienvenida, bebidas de autor y fotografías bajo el cielo de luces.',
         icono: 'sparkle'
       },
       {
         hora: '20:00 hrs',
         titulo: 'Gran Entrada y Vals Real',
-        lugar: 'Salón Principal · Las Nubes Eventos',
-        descripcion: 'El momento más esperado: la entrada de Pau, el vals tradicional y un baile mágico bajo los candelabros de cristal.',
+        lugar: 'Salón Jardín · Las Nubes Eventos',
+        descripcion: 'El momento más esperado: la entrada de Pau, el vals tradicional y un baile mágico bajo las luces del Salón Jardín.',
         icono: 'crown'
       },
       {
         hora: '21:00 hrs',
         titulo: 'Cena de Gala & Brindis',
-        lugar: 'Banquete de XV Años',
+        lugar: 'Salón Jardín · Banquete de XV Años',
         descripcion: 'Menú especialmente diseñado para celebrar, brindar y compartir los mejores deseos con Pau.',
         icono: 'champagne'
       },
       {
         hora: '22:00 hrs',
         titulo: 'Baile Encantado',
-        lugar: 'Pista Estelar · Las Nubes Eventos',
+        lugar: 'Pista Estelar · Salón Jardín',
         descripcion: '¡Que continúe la celebración! Música, luces, sorpresas y fiesta hasta el amanecer.',
         icono: 'music'
       }
@@ -116,7 +116,7 @@ window.XV_CONFIG = {
   ubicaciones: {
     eyebrow: 'Capítulo III · Escenarios del Cuento',
     titulo: 'Ceremonia & Fiesta en un Mismo Lugar',
-    subtitulo: 'La misa y la recepción se celebrarán dentro de Las Nubes Eventos, rodeados de jardines y arquitectura de cuento.',
+    subtitulo: 'La misa y la fiesta se celebrarán dentro de Las Nubes Eventos, entre la capilla y el encantador Salón Jardín.',
     lugares: [
       {
         badge: 'Misa · 6:00 PM',
@@ -129,11 +129,11 @@ window.XV_CONFIG = {
       },
       {
         badge: 'Fiesta · 7:00 PM',
-        titulo: 'Las Nubes Eventos',
+        titulo: 'Salón Jardín · Las Nubes Eventos',
         hora: '19:00 hrs',
         direccion: 'Carretera Nacional Km. 254, Col. Los Rodríguez, C.P. 67300, Santiago, N.L.',
-        detalle: 'Al terminar la ceremonia religiosa pasaremos directamente al salón en el mismo recinto. Estacionamiento y valet parking en el lugar.',
-        imagen: 'assets/images/venue-salon-las-nubes.jpg',
+        detalle: 'Al terminar la ceremonia religiosa pasaremos directamente al Salón Jardín en el mismo recinto. Estacionamiento y valet parking en el lugar.',
+        imagen: 'assets/images/venue-salon-jardin-las-nubes.jpg',
         mapsUrl: 'https://www.google.com/maps/place/Las+Nubes+Eventos/@25.4672104,-100.176926,17z/data=!3m1!4b1!4m5!3m4!1s0x86629893a4333f81:0xa02d51e7eb0f3ae7!8m2!3d25.4672056!4d-100.1747373'
       }
     ]
@@ -204,9 +204,9 @@ window.XV_CONFIG = {
         formato: 'normal'
       },
       {
-        src: 'assets/images/venue-salon-las-nubes.jpg',
-        titulo: 'Las Nubes Eventos',
-        subtitulo: 'El escenario donde celebraremos esta noche mágica',
+        src: 'assets/images/venue-salon-jardin-las-nubes.jpg',
+        titulo: 'Salón Jardín · Las Nubes',
+        subtitulo: 'Bajo un cielo de luces donde celebraremos esta noche mágica',
         formato: 'normal'
       }
     ]
