@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mis XV Años · Paulina | Noche Real en el Jardín de Cristal</title>
+  <meta name="description" content="Te invito a vivir una noche mágica bajo las estrellas y el cristal para celebrar los XV Años de Paulina." />
+  <meta name="theme-color" content="#120E26" />
+
+  <!-- Open Graph para compartir por WhatsApp y redes -->
+  <meta property="og:title" content="Mis XV Años · Paulina" />
+  <meta property="og:description" content="Noche Real en el Jardín de Cristal · Sábado 15 de Mayo, 2027. Abre tu invitación mágica." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jparedesj.github.io/xv-pau/" />
+  <meta property="og:image" content="https://jparedesj.github.io/xv-pau/assets/images/hero-palace.jpg" />
+  <meta property="og:image:width" content="1408" />
+  <meta property="og:image:height" content="768" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Tipografía Editorial de Alta Costura y Cuento de Hadas -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="gate-locked">
+  <!-- Lienzo ambiental de polvo de estrellas y luciérnagas de cristal -->
+  <canvas id="starlight-canvas" aria-hidden="true"></canvas>
+
+  <!-- =====================================================================
+       RITUAL DE APERTURA · SELLO REAL DE CRISTAL
+  ====================================================================== -->
+  <div id="envelope-gate" class="envelope-gate" role="dialog" aria-modal="true" aria-label="Apertura de invitación de XV años">
+    <div class="gate-curtain gate-curtain--left" aria-hidden="true"></div>
+    <div class="gate-curtain gate-curtain--right" aria-hidden="true"></div>
+
+    <div class="gate-card">
+      <div class="gate-arch-frame" aria-hidden="true">
+        <svg viewBox="0 0 360 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 462V175C18 85 90 18 180 18C270 18 342 85 342 175V462H18Z" stroke="url(#gateStroke)" stroke-width="1" opacity="0.7" />
+          <path d="M28 452V178C28 94 96 28 180 28C264 28 332 94 332 178V452H28Z" stroke="url(#gateStroke)" stroke-width="0.6" stroke-dasharray="3 4" opacity="0.55" />
+          <path d="M180 4L184 14L194 18L184 22L180 32L176 22L166 18L176 14L180 4Z" fill="#E9DEFF" />
+          <circle cx="136" cy="24" r="1.8" fill="#D5C4FF" opacity="0.8" />
+          <circle cx="224" cy="24" r="1.8" fill="#D5C4FF" opacity="0.8" />
+          <defs>
+            <linearGradient id="gateStroke" x1="18" y1="18" x2="342" y2="462" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#FFFFFF" stop-opacity="0.85" />
+              <stop offset="0.5" stop-color="#C8B6FF" stop-opacity="0.45" />
+              <stop offset="1" stop-color="#E4ECFA" stop-opacity="0.8" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <p class="gate-eyebrow">Invitación Real · XV Años</p>
+
+      <!-- Emblema Real Monograma P · XV -->
+      <div class="royal-crest royal-crest--gate" aria-hidden="true">
+        <svg viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="90" cy="90" r="76" stroke="url(#crestGrad)" stroke-width="1" opacity="0.65" />
+          <circle cx="90" cy="90" r="66" stroke="url(#crestGrad)" stroke-width="0.75" stroke-dasharray="2 5" opacity="0.75" />
+          <!-- Media luna celestial superior -->
+          <path d="M90 12C95 19 95 27 90 33C82 32 77 26 77 22.5C77 18 82 13 90 12Z" fill="#EFE7FF" opacity="0.9" />
+          <path d="M90 6L92 11L97 13L92 15L90 20L88 15L83 13L88 11L90 6Z" fill="#FFFFFF" />
+          <!-- Destellos laterales de cristal -->
+          <path d="M18 90L24 88L26 82L28 88L34 90L28 92L26 98L24 92L18 90Z" fill="#D7C7FF" />
+          <path d="M146 90L152 88L154 82L156 88L162 90L156 92L154 98L152 92L146 90Z" fill="#D7C7FF" />
+          <!-- Ramas botánicas de cristal inferiores -->
+          <path d="M44 134C58 148 73 155 90 156C107 155 122 148 136 134" stroke="url(#crestGrad)" stroke-width="1" stroke-linecap="round" />
+          <path d="M90 150L93 156L90 162L87 156L90 150Z" fill="#FFFFFF" />
+          <defs>
+            <linearGradient id="crestGrad" x1="14" y1="14" x2="166" y2="166" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#FFFFFF" />
+              <stop offset="0.5" stop-color="#CBB8FF" />
+              <stop offset="1" stop-color="#DCE4F6" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="royal-crest__letters">
+          <span class="royal-crest__mono" data-bind="quinceanera.monograma">P</span>
+          <span class="royal-crest__xv">XV</span>
+        </div>
+      </div>
+
+      <h1 class="gate-title" data-bind="quinceanera.nombreCompleto">Paulina</h1>
+      <p class="gate-subtitle" data-bind="quinceanera.fraseApertura">
+        Tiene el honor de invitarte a celebrar el comienzo de un nuevo sueño
+      </p>
+
+      <div class="gate-actions">
+        <button type="button" id="open-invitation-btn" class="wax-seal-btn">
+          <span class="wax-seal-btn__halo" aria-hidden="true"></span>
+          <span class="wax-seal-btn__gem" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z" />
+            </svg>
+          </span>
+          <span class="wax-seal-btn__text">Abrir Invitación</span>
+        </button>
+
+        <button type="button" id="open-silent-btn" class="gate-silent-link">
+          Entrar en silencio
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       NAVEGACIÓN FLOTANTE DE CRISTAL + CONSTELACIÓN DE CAPÍTULOS
+  ====================================================================== -->
+  <header id="site-nav" class="site-nav" aria-label="Navegación principal">
+    <div class="site-nav__inner">
+      <a href="#inicio" class="site-nav__brand" aria-label="Volver al inicio">
+        <span class="brand-diamond" aria-hidden="true">✦</span>
+        <span data-bind="quinceanera.apodo">Pau</span>
+        <span class="brand-xv">XV</span>
+      </a>
+
+      <nav class="site-nav__links" aria-label="Secciones de la invitación">
+        <a href="#historia">Historia</a>
+        <a href="#itinerario">Itinerario</a>
+        <a href="#ubicaciones">Lugares</a>
+        <a href="#vestimenta">Vestimenta</a>
+        <a href="#galeria">Galería</a>
+        <a href="#regalos">Regalos</a>
+      </nav>
+
+      <div class="site-nav__cta-wrap">
+        <a href="#rsvp" class="nav-rsvp-pill">Confirmar</a>
+        <button type="button" id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú desplegable móvil -->
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+      <a href="#inicio">Portada</a>
+      <a href="#cuenta-regresiva">Cuenta Regresiva</a>
+      <a href="#historia">Historia &amp; Corte</a>
+      <a href="#itinerario">Itinerario</a>
+      <a href="#ubicaciones">Ceremonia &amp; Recepción</a>
+      <a href="#vestimenta">Código de Vestimenta</a>
+      <a href="#galeria">Galería Encantada</a>
+      <a href="#regalos">Mesa de Regalos</a>
+      <a href="#rsvp" class="mobile-drawer__rsvp">Confirmar Asistencia</a>
+    </div>
+  </header>
+
+  <!-- Constelación lateral de progreso (Desktop) -->
+  <aside class="chapter-constellation" aria-label="Progreso de lectura">
+    <a href="#inicio" class="constellation-dot is-active" data-section="inicio" data-label="Portada"></a>
+    <a href="#cuenta-regresiva" class="constellation-dot" data-section="cuenta-regresiva" data-label="Reloj Encantado"></a>
+    <a href="#historia" class="constellation-dot" data-section="historia" data-label="Érase una vez"></a>
+    <a href="#itinerario" class="constellation-dot" data-section="itinerario" data-label="Itinerario"></a>
+    <a href="#ubicaciones" class="constellation-dot" data-section="ubicaciones" data-label="Escenarios"></a>
+    <a href="#vestimenta" class="constellation-dot" data-section="vestimenta" data-label="Vestimenta"></a>
+    <a href="#galeria" class="constellation-dot" data-section="galeria" data-label="Galería"></a>
+    <a href="#regalos" class="constellation-dot" data-section="regalos" data-label="Regalos"></a>
+    <a href="#rsvp" class="constellation-dot" data-section="rsvp" data-label="Confirmar"></a>
+  </aside>
+
+  <!-- Control flotante de música encantada -->
+  <div class="music-fab" id="music-fab">
+    <button type="button" id="music-toggle-btn" class="music-fab__btn" aria-label="Reproducir o pausar música" aria-pressed="false">
+      <span class="music-fab__ring" aria-hidden="true"></span>
+      <span class="music-fab__icon" aria-hidden="true">
+        <svg class="icon-note" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M9 18V5l12-2v13" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="6" cy="18" r="3" />
+          <circle cx="18" cy="16" r="3" />
+        </svg>
+        <svg class="icon-pause" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8">
+          <line x1="8" y1="6" x2="8" y2="18" stroke-linecap="round" />
+          <line x1="16" y1="6" x2="16" y2="18" stroke-linecap="round" />
+        </svg>
+      </span>
+    </button>
+    <div class="music-fab__label" aria-live="polite">
+      <span class="music-fab__title" data-bind="musica.tituloCancion">Vals del Jardín de Cristal</span>
+      <span class="music-fab__status" id="music-status-text">Música en pausa</span>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       CONTENIDO PRINCIPAL ONE-PAGE
+  ====================================================================== -->
+  <main id="storybook-main">
+
+    <!-- -------------------------------------------------------------------
+         CAPÍTULO 0 · PORTADA HERO CINEMATOGRÁFICA (Noche Real Encantada)
+    -------------------------------------------------------------------- -->
+    <section id="inicio" class="hero section-dark">
+      <div class="hero__backdrop" aria-hidden="true">
+        <img id="hero-bg-img" src="assets/images/hero-palace.jpg" alt="" class="hero__img" />
+        <div class="hero__vignette"></div>
+        <div class="hero__aurora"></div>
+      </div>
+
+      <!-- Marco arquitectónico de arco de cristal -->
+      <div class="hero__arch-svg" aria-hidden="true">
+        <svg viewBox="0 0 1200 760" preserveAspectRatio="xMidYMin slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M90 760V340C90 155 310 38 600 38C890 38 1110 155 1110 340V760" stroke="url(#heroArchGrad)" stroke-width="1" opacity="0.45" />
+          <path d="M112 760V348C112 172 325 60 600 60C875 60 1088 172 1088 348V760" stroke="url(#heroArchGrad)" stroke-width="0.6" stroke-dasharray="4 7" opacity="0.35" />
+          <path d="M600 18L604 30L616 34L604 38L600 50L596 38L584 34L596 30L600 18Z" fill="#F2EAFF" opacity="0.95" />
+          <circle cx="540" cy="40" r="2" fill="#D5C6FF" opacity="0.7" />
+          <circle cx="660" cy="40" r="2" fill="#D5C6FF" opacity="0.7" />
+          <defs>
+            <linearGradient id="heroArchGrad" x1="600" y1="38" x2="600" y2="760" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#FFFFFF" stop-opacity="0.9" />
+              <stop offset="0.45" stop-color="#CCB9FF" stop-opacity="0.45" />
+              <stop offset="1" stop-color="#CCB9FF" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
+      <div class="hero__content container">
+        <p class="eyebrow eyebrow--light hero-stagger" data-bind="quinceanera.eyebrowPortada">
+          Noche Real · Jardín de Cristal
+        </p>
+
+        <p class="hero__script hero-stagger" data-bind="quinceanera.tituloPortada">Mis XV Años</p>
+
+        <h1 class="hero__name hero-stagger" data-bind="quinceanera.nombreCompleto">Paulina</h1>
+
+        <div class="hero__nickname-wrap hero-stagger">
+          <span class="ornament-line"></span>
+          <span class="hero__nickname">✦ <span data-bind="quinceanera.apodo">Pau</span> ✦</span>
+          <span class="ornament-line"></span>
+        </div>
+
+        <p class="hero__tagline hero-stagger" data-bind="quinceanera.subtituloPortada">
+          Una noche escrita entre estrellas, música y cristal
+        </p>
+
+        <!-- Placa real de fecha -->
+        <div class="hero__date-plaque hero-stagger" aria-label="Fecha del evento">
+          <div class="date-plaque__side">
+            <span class="date-plaque__label" data-bind="evento.diaSemana">Sábado</span>
+            <span class="date-plaque__sub" data-bind="evento.horaInicioTexto">17:30 hrs</span>
+          </div>
+          <div class="date-plaque__center">
+            <span class="date-plaque__day" data-bind="evento.diaNumero">15</span>
+            <span class="date-plaque__month" data-bind="evento.mes">Mayo</span>
+          </div>
+          <div class="date-plaque__side">
+            <span class="date-plaque__label" data-bind="evento.anio">2027</span>
+            <span class="date-plaque__sub" data-bind="evento.ciudad">Ciudad de México</span>
+          </div>
+        </div>
+
+        <div class="hero__actions hero-stagger">
+          <a href="#rsvp" class="btn btn--crystal">
+            <span>Confirmar Asistencia</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#cuenta-regresiva" class="btn btn--ghost-light">
+            <span>Comenzar el Cuento</span>
+          </a>
+        </div>
+      </div>
+
+      <a href="#cuenta-regresiva" class="scroll-cue" aria-label="Deslizar hacia la cuenta regresiva">
+        <span class="scroll-cue__text">Desliza para descubrir la historia</span>
+        <span class="scroll-cue__stem" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         CUENTA REGRESIVA · EL RELOJ ENCANTADO (Jardín de Cristal Perla)
+    -------------------------------------------------------------------- -->
+    <section id="cuenta-regresiva" class="section section-crystal countdown-section">
+      <!-- Divisor arqueado de transición Noche -> Cristal -->
+      <div class="arch-divider arch-divider--top-night" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+          <path d="M0,0 L1440,0 L1440,28 C1140,95 300,95 0,28 Z" fill="#0F0C22" />
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="crystal-emblem" aria-hidden="true">✦ ☽ ✦</span>
+          <p class="eyebrow">Antes de las doce campanadas</p>
+          <h2 class="section-title">La Cuenta Regresiva Encantada</h2>
+          <p class="section-lead" data-bind="evento.fechaTexto">Sábado 15 de Mayo, 2027</p>
+        </div>
+
+        <div class="countdown-grid reveal" id="countdown-grid" aria-live="polite">
+          <div class="countdown-facet">
+            <span class="countdown-facet__value" id="cd-days">000</span>
+            <span class="countdown-facet__label">Días</span>
+          </div>
+          <span class="countdown-sep" aria-hidden="true">✦</span>
+          <div class="countdown-facet">
+            <span class="countdown-facet__value" id="cd-hours">00</span>
+            <span class="countdown-facet__label">Horas</span>
+          </div>
+          <span class="countdown-sep" aria-hidden="true">✦</span>
+          <div class="countdown-facet">
+            <span class="countdown-facet__value" id="cd-minutes">00</span>
+            <span class="countdown-facet__label">Minutos</span>
+          </div>
+          <span class="countdown-sep" aria-hidden="true">✦</span>
+          <div class="countdown-facet">
+            <span class="countdown-facet__value" id="cd-seconds">00</span>
+            <span class="countdown-facet__label">Segundos</span>
+          </div>
+        </div>
+
+        <div class="countdown-actions reveal">
+          <button type="button" id="download-ics-btn" class="btn btn--amethyst">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="5" width="18" height="16" rx="3" />
+              <path d="M16 3v4M8 3v4M3 10h18" stroke-linecap="round" />
+            </svg>
+            <span>Guardar en mi Calendario (.ics)</span>
+          </button>
+          <a id="google-cal-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark">
+            <span>Agregar a Google Calendar</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         CAPÍTULO I · ÉRASE UNA VEZ & CORTE DE HONOR
+    -------------------------------------------------------------------- -->
+    <section id="historia" class="section section-pearl story-section">
+      <div class="container">
+        <div class="story-layout">
+          <!-- Retrato en marco de arco gótico de cristal -->
+          <div class="story-portrait-col reveal">
+            <div class="portrait-arch-frame">
+              <div class="portrait-arch-frame__halo" aria-hidden="true"></div>
+              <div class="portrait-arch-frame__inner">
+                <img
+                  id="story-portrait-img"
+                  src="assets/images/portrait-pau.jpg"
+                  alt="Retrato de ensueño de Paulina en el Jardín de Cristal"
+                  loading="lazy"
+                />
+              </div>
+              <div class="portrait-arch-frame__badge" aria-hidden="true">
+                <span>XV</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carta poética -->
+          <div class="story-text-col reveal">
+            <p class="eyebrow" data-bind="historia.eyebrow">Capítulo I · Érase una vez</p>
+            <h2 class="section-title section-title--left" data-bind="historia.titulo">Un Sueño que Florece en Cristal</h2>
+
+            <blockquote class="story-quote" data-bind="historia.cita">
+              «Hay noches en las que el tiempo se detiene, las estrellas descienden al jardín y un sueño de infancia se convierte en el inicio de una historia inolvidable.»
+            </blockquote>
+
+            <div class="story-paragraphs" id="story-paragraphs"></div>
+
+            <p class="story-signature">
+              — <span data-bind="quinceanera.apodo">Pau</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Corte de Honor · Padres y Padrinos -->
+        <div class="court-card reveal">
+          <div class="court-card__ornament" aria-hidden="true">
+            <svg viewBox="0 0 280 34" width="240" height="30" fill="none">
+              <path d="M10 17H112M168 17H270" stroke="url(#courtLine)" stroke-width="1" />
+              <path d="M140 3L143.5 13.5L154 17L143.5 20.5L140 31L136.5 20.5L126 17L136.5 13.5L140 3Z" fill="#7D64BE" />
+              <circle cx="118" cy="17" r="2.2" fill="#B5A1EA" />
+              <circle cx="162" cy="17" r="2.2" fill="#B5A1EA" />
+              <defs>
+                <linearGradient id="courtLine" x1="10" y1="17" x2="270" y2="17" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#9A86D4" stop-opacity="0" />
+                  <stop offset="0.5" stop-color="#8B73CA" stop-opacity="0.7" />
+                  <stop offset="1" stop-color="#9A86D4" stop-opacity="0" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+
+          <div class="court-grid">
+            <div class="court-group">
+              <p class="court-group__label" data-bind="historia.padres.etiqueta">Con la bendición de mis padres</p>
+              <ul class="court-group__names" id="parents-list"></ul>
+            </div>
+
+            <div class="court-divider" aria-hidden="true">
+              <span>✦</span>
+            </div>
+
+            <div class="court-group">
+              <p class="court-group__label" data-bind="historia.padrinos.etiqueta">Acompañada de mis padrinos</p>
+              <ul class="court-group__names" id="godparents-list"></ul>
+            </div>
+          </div>
+
+          <p class="court-card__note" data-bind="historia.notaFamilia">
+            Y con el cariño inmenso de mi familia y amigos, quienes hacen posible este cuento.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         CAPÍTULO II · EL ITINERARIO DE LA NOCHE ENCANTADA (Noche Estelar)
+    -------------------------------------------------------------------- -->
+    <section id="itinerario" class="section section-dark itinerary-section">
+      <div class="arch-divider arch-divider--top-pearl" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+          <path d="M0,0 L1440,0 L1440,28 C1140,95 300,95 0,28 Z" fill="#FAF8FF" />
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="crystal-emblem crystal-emblem--light" aria-hidden="true">✦ ✧ ✦</span>
+          <p class="eyebrow eyebrow--light" data-bind="itinerario.eyebrow">Capítulo II · El Reloj Encantado</p>
+          <h2 class="section-title section-title--light" data-bind="itinerario.titulo">Itinerario de la Noche</h2>
+          <p class="section-lead section-lead--light" data-bind="itinerario.subtitulo">
+            Cada instante fue pensado como un capítulo de ensueño para disfrutar juntos antes y después de la medianoche.
+          </p>
+        </div>
+
+        <div class="timeline" id="timeline-list">
+          <div class="timeline__rail" aria-hidden="true">
+            <div class="timeline__rail-fill" id="timeline-rail-fill"></div>
+          </div>
+          <!-- Los hitos del itinerario se generan dinámicamente desde config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         CAPÍTULO III · ESCENARIOS DEL CUENTO (Ceremonia y Recepción)
+    -------------------------------------------------------------------- -->
+    <section id="ubicaciones" class="section section-crystal venues-section">
+      <div class="arch-divider arch-divider--top-night" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+          <path d="M0,0 L1440,0 L1440,28 C1140,95 300,95 0,28 Z" fill="#110E25" />
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="crystal-emblem" aria-hidden="true">✦ ❖ ✦</span>
+          <p class="eyebrow" data-bind="ubicaciones.eyebrow">Capítulo III · Escenarios del Cuento</p>
+          <h2 class="section-title" data-bind="ubicaciones.titulo">Ceremonia &amp; Recepción</h2>
+          <p class="section-lead" data-bind="ubicaciones.subtitulo">
+            Dos escenarios llenos de encanto elegidos para enmarcar esta noche inolvidable.
+          </p>
+        </div>
+
+        <div class="venues-grid" id="venues-grid">
+          <!-- Tarjetas de lugares inyectadas desde config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         CAPÍTULO IV · ATELIER REAL · CÓDIGO DE VESTIMENTA
+    -------------------------------------------------------------------- -->
+    <section id="vestimenta" class="section section-pearl dresscode-section">
+      <div class="container">
+        <div class="atelier-card reveal">
+          <div class="section-header">
+            <p class="eyebrow" data-bind="vestimenta.eyebrow">Capítulo IV · Atelier Real</p>
+            <h2 class="section-title" data-bind="vestimenta.titulo">Código de Vestimenta</h2>
+            <p class="atelier-code" data-bind="vestimenta.codigo">Etiqueta Rigurosa · Formal de Gala</p>
+            <p class="section-lead" data-bind="vestimenta.descripcion"></p>
+          </div>
+
+          <div class="atelier-columns">
+            <div class="atelier-box">
+              <div class="atelier-box__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.3">
+                  <path d="M19 9L24 14L29 9" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M17 12L20 21L11 40H37L28 21L31 12" stroke-linejoin="round" />
+                  <path d="M20 21H28" stroke-linecap="round" />
+                  <circle cx="24" cy="6" r="1.5" fill="currentColor" />
+                </svg>
+              </div>
+              <h3 data-bind="vestimenta.damas.titulo">Damas</h3>
+              <p data-bind="vestimenta.damas.texto"></p>
+            </div>
+
+            <div class="atelier-box">
+              <div class="atelier-box__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.3">
+                  <path d="M16 10L24 18L32 10" stroke-linejoin="round" />
+                  <path d="M14 11L9 19L14 23V40H34V23L39 19L34 11" stroke-linejoin="round" />
+                  <path d="M24 18V40" stroke-linecap="round" />
+                  <path d="M21 15L24 17L27 15L27 19L24 17L21 19V15Z" fill="currentColor" />
+                </svg>
+              </div>
+              <h3 data-bind="vestimenta.caballeros.titulo">Caballeros</h3>
+              <p data-bind="vestimenta.caballeros.texto"></p>
+            </div>
+          </div>
+
+          <!-- Paleta de inspiración -->
+          <div class="palette-block">
+            <p class="palette-block__label">Paleta de Inspiración Sugerida</p>
+            <div class="palette-swatches" id="palette-swatches"></div>
+          </div>
+
+          <!-- Color reservado para la quinceañera -->
+          <div class="reserved-color-banner">
+            <span class="reserved-swatch" id="reserved-color-dot" aria-hidden="true"></span>
+            <div class="reserved-color-banner__copy">
+              <p class="reserved-color-banner__eyebrow" data-bind="vestimenta.colorReservado.etiqueta">
+                Color Reservado para la Quinceañera
+              </p>
+              <p class="reserved-color-banner__title" data-bind="vestimenta.colorReservado.nombre">
+                Lila Encantado &amp; Lavanda Cristal
+              </p>
+              <p class="reserved-color-banner__note" data-bind="vestimenta.colorReservado.nota"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         CAPÍTULO V · GALERÍA ENCANTADA (Noche Real + Lightbox)
+    -------------------------------------------------------------------- -->
+    <section id="galeria" class="section section-dark gallery-section">
+      <div class="arch-divider arch-divider--top-pearl" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+          <path d="M0,0 L1440,0 L1440,28 C1140,95 300,95 0,28 Z" fill="#FAF8FF" />
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="crystal-emblem crystal-emblem--light" aria-hidden="true">✦ ❄ ✦</span>
+          <p class="eyebrow eyebrow--light" data-bind="galeria.eyebrow">Capítulo V · Destellos de un Sueño</p>
+          <h2 class="section-title section-title--light" data-bind="galeria.titulo">Galería Encantada</h2>
+          <p class="section-lead section-lead--light" data-bind="galeria.subtitulo"></p>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <!-- Tarjetas de galería inyectadas desde config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         CAPÍTULO VI · MESA DE REGALOS & LLUVIA DE SOBRES
+    -------------------------------------------------------------------- -->
+    <section id="regalos" class="section section-crystal gifts-section">
+      <div class="arch-divider arch-divider--top-night" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+          <path d="M0,0 L1440,0 L1440,28 C1140,95 300,95 0,28 Z" fill="#110E25" />
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="crystal-emblem" aria-hidden="true">✦ ❖ ✦</span>
+          <p class="eyebrow" data-bind="regalos.eyebrow">Capítulo VI · Detalles con Cariño</p>
+          <h2 class="section-title" data-bind="regalos.titulo">Mesa de Regalos</h2>
+          <p class="section-lead" data-bind="regalos.subtitulo"></p>
+        </div>
+
+        <div class="gifts-grid">
+          <!-- Mesa departamental -->
+          <article class="gift-card reveal">
+            <div class="gift-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.4">
+                <rect x="6" y="16" width="28" height="18" rx="3" />
+                <path d="M4 12h32v4H4z" />
+                <path d="M20 12v22" />
+                <path d="M20 12c-3.5-5-9-5-9-1.5S15.5 12 20 12zM20 12c3.5-5 9-5 9-1.5S24.5 12 20 12z" />
+              </svg>
+            </div>
+            <p class="gift-card__eyebrow" data-bind="regalos.mesa.etiqueta">Tienda Departamental</p>
+            <h3 class="gift-card__title" data-bind="regalos.mesa.tienda">Liverpool</h3>
+            <p class="gift-card__desc" data-bind="regalos.mesa.descripcion"></p>
+
+            <div class="copy-box">
+              <div>
+                <span class="copy-box__label">Número de Evento</span>
+                <strong class="copy-box__value" id="gift-event-number" data-bind="regalos.mesa.numeroEvento">51842907</strong>
+              </div>
+              <button type="button" class="copy-chip" data-copy-target="gift-event-number" data-copy-label="Número de evento">
+                Copiar
+              </button>
+            </div>
+
+            <a id="gift-store-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--amethyst btn--full">
+              <span>Ir a la Mesa de Regalos</span>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </article>
+
+          <!-- Lluvia de sobres / Transferencia -->
+          <article class="gift-card reveal">
+            <div class="gift-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.4">
+                <rect x="5" y="10" width="30" height="20" rx="3" />
+                <path d="M6 12l14 10 14-10" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M20 4l1.2 2.8L24 8l-2.8 1.2L20 12l-1.2-2.8L16 8l2.8-1.2L20 4z" fill="currentColor" stroke="none" />
+              </svg>
+            </div>
+            <p class="gift-card__eyebrow" data-bind="regalos.sobre.etiqueta">Lluvia de Sobres</p>
+            <h3 class="gift-card__title" data-bind="regalos.sobre.titulo">Cofre de Cristal &amp; Transferencia</h3>
+            <p class="gift-card__desc" data-bind="regalos.sobre.descripcion"></p>
+
+            <div class="bank-meta">
+              <div>
+                <span>Banco</span>
+                <strong data-bind="regalos.sobre.banco">BBVA México</strong>
+              </div>
+              <div>
+                <span>Titular</span>
+                <strong data-bind="regalos.sobre.titular">Sofía Mendoza (XV Pau)</strong>
+              </div>
+            </div>
+
+            <div class="copy-box">
+              <div>
+                <span class="copy-box__label">CLABE Interbancaria</span>
+                <strong class="copy-box__value copy-box__value--mono" id="gift-clabe-value" data-bind="regalos.sobre.clabe">
+                  0121 8001 5842 9012 34
+                </strong>
+              </div>
+              <button type="button" class="copy-chip" data-copy-target="gift-clabe-value" data-copy-label="CLABE">
+                Copiar
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------------------
+         CAPÍTULO VII · CONFIRMACIÓN REAL (RSVP + PASE DIGITAL + WHATSAPP)
+    -------------------------------------------------------------------- -->
+    <section id="rsvp" class="section section-dark rsvp-section">
+      <div class="arch-divider arch-divider--top-crystal" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
+          <path d="M0,0 L1440,0 L1440,28 C1140,95 300,95 0,28 Z" fill="#F3EEFD" />
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="crystal-emblem crystal-emblem--light" aria-hidden="true">✦ ☽ ✦</span>
+          <p class="eyebrow eyebrow--light" data-bind="rsvp.eyebrow">Capítulo VII · Confirmación Real</p>
+          <h2 class="section-title section-title--light" data-bind="rsvp.titulo">Confirma tu Asistencia</h2>
+          <p class="section-lead section-lead--light" data-bind="rsvp.subtitulo"></p>
+          <p class="rsvp-deadline" data-bind="rsvp.fechaLimite"></p>
+        </div>
+
+        <div class="rsvp-shell reveal">
+          <!-- Formulario RSVP -->
+          <form id="rsvp-form" class="rsvp-form" novalidate>
+            <div class="form-group">
+              <label for="rsvp-name">Nombre completo o familia</label>
+              <input
+                type="text"
+                id="rsvp-name"
+                name="name"
+                placeholder="Ej. Familia López Herrera / Mariana Cruz"
+                required
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="form-group">
+              <span class="form-label-text">¿Nos acompañarás en esta noche mágica?</span>
+              <div class="attendance-toggle" role="radiogroup" aria-label="Confirmación de asistencia">
+                <label class="attendance-option">
+                  <input type="radio" name="attending" value="yes" checked />
+                  <span>✦ ¡Sí, ahí estaré!</span>
+                </label>
+                <label class="attendance-option">
+                  <input type="radio" name="attending" value="no" />
+                  <span>Con tristeza, no podré asistir</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group" id="guests-count-group">
+              <span class="form-label-text">Número de asistentes confirmados</span>
+              <div class="guest-pills" id="guest-pills" role="radiogroup" aria-label="Número de personas">
+                <!-- Botones generados según maxInvitados en config.js -->
+              </div>
+            </div>
+
+            <div class="form-row-two">
+              <div class="form-group" id="song-group">
+                <label for="rsvp-song">Canción que no puede faltar en la pista 🎵</label>
+                <input
+                  type="text"
+                  id="rsvp-song"
+                  name="song"
+                  placeholder="Artista o canción favorita"
+                />
+              </div>
+
+              <div class="form-group" id="diet-group">
+                <label for="rsvp-diet">Alergias o notas de menú (opcional)</label>
+                <input
+                  type="text"
+                  id="rsvp-diet"
+                  name="diet"
+                  placeholder="Ej. Menú vegetariano, sin nueces"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="rsvp-message">Déjale un deseo mágico a Pau (opcional)</label>
+              <textarea
+                id="rsvp-message"
+                name="message"
+                rows="3"
+                placeholder="Escribe un mensaje especial para guardar en el libro de sus XV años..."
+              ></textarea>
+            </div>
+
+            <p class="rsvp-form__note" data-bind="rsvp.notaPase"></p>
+
+            <button type="submit" class="btn btn--crystal btn--full btn--lg">
+              <span>Generar mi Pase Real y Confirmar</span>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z" />
+              </svg>
+            </button>
+          </form>
+
+          <!-- Pase Real Generado (oculto hasta confirmar) -->
+          <div id="rsvp-pass-view" class="rsvp-pass-view" hidden>
+            <div class="royal-pass" id="royal-pass-card">
+              <div class="royal-pass__top">
+                <span class="royal-pass__badge">Pase Real de Invitado</span>
+                <span class="royal-pass__mono">P · XV</span>
+              </div>
+              <h3 class="royal-pass__guest" id="pass-guest-name">Invitado Especial</h3>
+              <p class="royal-pass__status" id="pass-status-line">Asistencia confirmada · 2 pases</p>
+
+              <div class="royal-pass__details">
+                <div>
+                  <span>Fecha</span>
+                  <strong data-bind="evento.fechaTexto">Sábado 15 de Mayo, 2027</strong>
+                </div>
+                <div>
+                  <span>Recepción</span>
+                  <strong>Jardín Palacio de Cristal · 19:30 hrs</strong>
+                </div>
+              </div>
+
+              <p class="royal-pass__wish" id="pass-wish-preview" hidden></p>
+              <p class="royal-pass__code" id="pass-code-id">SELLO #XV-PAU-2027</p>
+            </div>
+
+            <div class="rsvp-pass-actions">
+              <a id="whatsapp-confirm-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--crystal btn--full btn--lg">
+                <span>Enviar Confirmación por WhatsApp</span>
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <button type="button" id="edit-rsvp-btn" class="btn btn--ghost-light">
+                Editar mi respuesta
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       EPÍLOGO · PIE DE PÁGINA
+  ====================================================================== -->
+  <footer id="epilogo" class="footer section-dark">
+    <div class="container footer__inner reveal">
+      <div class="royal-crest royal-crest--footer" aria-hidden="true">
+        <svg viewBox="0 0 120 120" fill="none">
+          <circle cx="60" cy="60" r="52" stroke="url(#footGrad)" stroke-width="1" opacity="0.6" />
+          <circle cx="60" cy="60" r="44" stroke="url(#footGrad)" stroke-width="0.6" stroke-dasharray="2 4" opacity="0.7" />
+          <path d="M60 4L62 10L68 12L62 14L60 20L58 14L52 12L58 10L60 4Z" fill="#EFE7FF" />
+          <defs>
+            <linearGradient id="footGrad" x1="8" y1="8" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#FFFFFF" />
+              <stop offset="0.5" stop-color="#C8B6FF" />
+              <stop offset="1" stop-color="#DCE4F6" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="royal-crest__letters royal-crest__letters--sm">
+          <span class="royal-crest__mono" data-bind="quinceanera.monograma">P</span>
+          <span class="royal-crest__xv">XV</span>
+        </div>
+      </div>
+
+      <p class="footer__quote" data-bind="cierre.frase"></p>
+      <p class="footer__signature" data-bind="cierre.firma"></p>
+
+      <div class="footer__hashtag-wrap">
+        <span class="footer__hashtag-label">Comparte tus fotos de la noche con</span>
+        <button type="button" class="hashtag-pill" id="hashtag-copy-btn">
+          <span id="hashtag-text" data-bind="quinceanera.hashtag">#XVPau2027</span>
+          <span class="hashtag-pill__hint">Copiar</span>
+        </button>
+      </div>
+
+      <div class="footer__bottom">
+        <span data-bind="cierre.notaPie">XV Años de Paulina · 15 de Mayo, 2027</span>
+        <a href="#inicio" class="back-to-top">Volver al inicio ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODAL LIGHTBOX DE GALERÍA
+  ====================================================================== -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Visor de fotografía" hidden>
+    <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Cerrar visor">✕</button>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Foto anterior">‹</button>
+    <figure class="lightbox__figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption class="lightbox__caption">
+        <span class="lightbox__counter" id="lightbox-counter">1 / 6</span>
+        <strong id="lightbox-title"></strong>
+        <span id="lightbox-subtitle"></span>
+      </figcaption>
+    </figure>
+    <button type="button" class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Foto siguiente">›</button>
+  </div>
+
+  <!-- Contenedor de notificaciones Toast -->
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts modulares -->
+  <script src="js/config.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
