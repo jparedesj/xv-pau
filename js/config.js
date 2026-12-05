@@ -61,11 +61,11 @@ window.XV_CONFIG = {
     ],
     padres: {
       etiqueta: 'Con la bendición de mis padres',
-      nombres: ['Sr. Alejandro Martínez', 'Sra. Sofía Mendoza']
+      nombres: ['Jorge Paredes', 'Miryam Yedra']
     },
     padrinos: {
-      etiqueta: 'Acompañada de mis padrinos',
-      nombres: ['Sr. Carlos Ramírez', 'Sra. Valeria Torres']
+      etiqueta: 'Acompañada de mis madrinas',
+      nombres: ['Berenice Paredes', 'Regina Paredes']
     },
     notaFamilia: 'Y con el cariño inmenso de mi familia y amigos, quienes hacen posible este cuento.'
   },
@@ -228,7 +228,7 @@ window.XV_CONFIG = {
       titulo: 'Cofre de Cristal & Transferencia',
       descripcion: 'En la recepción dispondremos de un cofre de cristal para sobres, o si prefieres realizar un detalle por transferencia bancaria:',
       banco: 'BBVA México',
-      titular: 'Sofía Mendoza (XV Pau)',
+      titular: 'Miryam Yedra (XV Pau)',
       clabe: '0121 8001 5842 9012 34'
     }
   },
