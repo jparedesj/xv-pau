@@ -670,8 +670,10 @@
           nav.classList.toggle('is-visible', y > window.innerHeight * 0.32);
         }
 
-        if (heroImg && !reducedMotion && y < window.innerHeight * 1.25) {
+        if (heroImg && !reducedMotion && window.innerWidth > 640 && y < window.innerHeight * 1.25) {
           heroImg.style.transform = `translateY(${Math.min(y * 0.14, 90)}px)`;
+        } else if (heroImg && window.innerWidth <= 640) {
+          heroImg.style.transform = '';
         }
 
         if (timeline && railFill) {
