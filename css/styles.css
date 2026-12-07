@@ -161,35 +161,40 @@ button {
   position: absolute;
   top: 0;
   bottom: 0;
-  width: 52%;
-  background:
-    radial-gradient(circle at 50% 25%, rgba(124, 98, 198, 0.24), transparent 55%),
-    linear-gradient(180deg, #0d0a1f 0%, #171234 52%, #0e0b22 100%);
+  width: 51%;
+  background: linear-gradient(180deg, #0d0a1f 0%, #171234 52%, #0e0b22 100%);
   transition: transform 1.15s cubic-bezier(0.76, 0, 0.24, 1);
   z-index: 1;
 }
 
 .gate-curtain--left {
   left: 0;
-  border-right: 1px solid rgba(220, 208, 255, 0.16);
 }
 
 .gate-curtain--right {
   right: 0;
-  border-left: 1px solid rgba(220, 208, 255, 0.16);
 }
 
 .gate-card {
   position: relative;
   z-index: 2;
-  width: min(100%, 420px);
-  padding: 4.2rem 2.6rem 3.8rem;
+  width: min(100%, 430px);
+  padding: 5.1rem 2.8rem 3.4rem;
   text-align: center;
   color: var(--ink-light);
   display: flex;
   flex-direction: column;
   align-items: center;
   transition: opacity 0.65s ease, transform 0.8s var(--ease-royal);
+}
+
+.gate-card::before {
+  content: '';
+  position: absolute;
+  inset: -14%;
+  background: radial-gradient(circle, rgba(132, 104, 212, 0.26), transparent 68%);
+  pointer-events: none;
+  z-index: -1;
 }
 
 .gate-arch-frame {
@@ -205,12 +210,12 @@ button {
 
 .gate-eyebrow {
   font-family: var(--font-sans);
-  font-size: 0.66rem;
+  font-size: 0.64rem;
   font-weight: 500;
-  letter-spacing: 0.24em;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--lilac-glow);
-  margin: 0.35rem 0 1.05rem;
+  margin: 0 0 1.15rem;
 }
 
 .royal-crest {
@@ -220,9 +225,9 @@ button {
 }
 
 .royal-crest--gate {
-  width: 132px;
-  height: 132px;
-  margin-bottom: 1rem;
+  width: 126px;
+  height: 126px;
+  margin-bottom: 0.85rem;
   filter: drop-shadow(0 0 22px rgba(197, 180, 246, 0.32));
 }
 
@@ -274,8 +279,8 @@ button {
   font-size: 1.16rem;
   font-style: italic;
   color: var(--ink-light-soft);
-  max-width: 28ch;
-  margin-bottom: 2rem;
+  max-width: 24ch;
+  margin-bottom: 1.7rem;
 }
 
 .gate-actions {
@@ -941,15 +946,15 @@ button {
   object-position: 50% 72%;
   transform: scale(1);
   will-change: transform;
-  filter: saturate(0.88) contrast(1.05) brightness(0.88);
+  filter: saturate(1.06) contrast(1.03) brightness(1.06);
 }
 
 .hero__vignette {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(ellipse 38% 48% at 50% 56%, rgba(56, 30, 118, 0.06) 0%, rgba(30, 18, 70, 0.58) 72%, rgba(12, 9, 28, 0.94) 100%),
-    linear-gradient(180deg, rgba(14, 10, 34, 0.86) 0%, rgba(38, 22, 84, 0.36) 24%, rgba(38, 22, 84, 0.06) 44%, rgba(32, 18, 72, 0.1) 76%, rgba(13, 10, 30, 0.94) 100%);
+    radial-gradient(ellipse 68% 62% at 50% 54%, transparent 0%, rgba(28, 16, 68, 0.12) 68%, rgba(12, 9, 28, 0.52) 100%),
+    linear-gradient(180deg, rgba(14, 10, 34, 0.56) 0%, rgba(24, 15, 58, 0.08) 20%, transparent 32%, transparent 74%, rgba(13, 10, 30, 0.78) 100%);
 }
 
 .hero__aurora {
@@ -1017,7 +1022,7 @@ button {
   color: var(--lilac-glow);
   line-height: 1;
   margin-top: 0.15rem;
-  text-shadow: 0 4px 28px rgba(196, 178, 250, 0.55);
+  text-shadow: 0 3px 18px rgba(10, 7, 26, 0.85), 0 4px 28px rgba(196, 178, 250, 0.55);
 }
 
 .hero__name {
@@ -1032,7 +1037,7 @@ button {
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0 8px 32px rgba(13, 8, 36, 0.8));
+  filter: drop-shadow(0 4px 16px rgba(10, 7, 26, 0.92)) drop-shadow(0 8px 32px rgba(13, 8, 36, 0.8));
   margin: 0.1rem 0 0.4rem;
 }
 
@@ -2732,8 +2737,8 @@ body.invitation-opened .hero-stagger:nth-child(7) { transition-delay: 0.62s; }
 
   .hero__vignette {
     background:
-      radial-gradient(ellipse 52% 40% at 51% 48%, rgba(56, 30, 118, 0.05) 0%, rgba(28, 16, 66, 0.56) 72%, rgba(12, 9, 28, 0.96) 100%),
-      linear-gradient(180deg, rgba(14, 10, 34, 0.88) 0%, rgba(38, 22, 84, 0.28) 22%, rgba(38, 22, 84, 0.04) 38%, rgba(24, 14, 54, 0.14) 68%, rgba(13, 10, 30, 0.98) 84%, #0f0c22 100%);
+      radial-gradient(ellipse 72% 52% at 51% 48%, transparent 0%, rgba(28, 16, 68, 0.12) 70%, rgba(12, 9, 28, 0.54) 100%),
+      linear-gradient(180deg, rgba(14, 10, 34, 0.58) 0%, rgba(24, 15, 58, 0.08) 18%, transparent 30%, transparent 72%, rgba(13, 10, 30, 0.9) 88%, #0f0c22 100%);
   }
 
   .hero__aurora {
