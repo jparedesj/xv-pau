@@ -77,7 +77,7 @@
   // 1. Hidratación de contenido desde config.js
   // --------------------------------------------------------------------------
   function hydrateContent() {
-    document.title = `${cfg.quinceanera.tituloPortada} · ${cfg.quinceanera.nombreCompleto} | ${cfg.quinceanera.eyebrowPortada}`;
+    document.title = `${cfg.quinceanera.tituloPortada} · ${cfg.quinceanera.nombreCompleto}`;
 
     document.querySelectorAll('[data-bind]').forEach((el) => {
       const value = getByPath(cfg, el.getAttribute('data-bind'));
@@ -134,8 +134,8 @@
           <div class="timeline-card">
             <span class="timeline-time">${item.hora}</span>
             <h3>${item.titulo}</h3>
-            <p class="timeline-place">${item.lugar}</p>
-            <p class="timeline-desc">${item.descripcion}</p>
+            ${item.lugar ? `<p class="timeline-place">${item.lugar}</p>` : ''}
+            ${item.descripcion ? `<p class="timeline-desc">${item.descripcion}</p>` : ''}
           </div>
           <div class="timeline-node" aria-hidden="true">${getTimelineIcon(item.icono)}</div>
         `;
@@ -159,7 +159,7 @@
           <div class="venue-card__body">
             <h3>${place.titulo}</h3>
             <p class="venue-card__address">${place.direccion}</p>
-            <p class="venue-card__note">${place.detalle}</p>
+            ${place.detalle ? `<p class="venue-card__note">${place.detalle}</p>` : ''}
             <div class="venue-card__actions">
               <a href="${place.mapsUrl}" target="_blank" rel="noopener noreferrer" class="btn btn--amethyst">
                 <span>Ver en Mapa</span>
@@ -218,14 +218,11 @@
       cfg.galeria.fotos.forEach((photo, idx) => {
         const btn = document.createElement('button');
         btn.type = 'button';
-        btn.className = 'gallery-card reveal';
-        btn.setAttribute('aria-label', `Ampliar fotografía: ${photo.titulo}`);
+        btn.className = `gallery-card${photo.formato === 'wide' ? ' gallery-card--wide' : ''} reveal`;
+        btn.setAttribute('aria-label', photo.titulo ? `Ampliar fotografía: ${photo.titulo}` : `Ampliar fotografía ${idx + 1}`);
+        const objectPos = photo.posicion ? ` style="object-position: ${photo.posicion};"` : '';
         btn.innerHTML = `
-          <img src="${photo.src}" alt="${photo.titulo} — ${photo.subtitulo}" loading="lazy" />
-          <div class="gallery-card__caption">
-            <span class="gallery-card__title">${photo.titulo}</span>
-            <span class="gallery-card__sub">${photo.subtitulo}</span>
-          </div>
+          <img src="${photo.src}" alt="${photo.titulo || `Galería XV de Paulina · foto ${idx + 1}`}" loading="lazy"${objectPos} />
         `;
         btn.addEventListener('click', () => openLightbox(idx));
         galleryGrid.appendChild(btn);
@@ -247,7 +244,7 @@
     if (!musicFab || !musicToggleBtn || !musicStatusText) return;
     musicFab.classList.toggle('is-playing', playing);
     musicToggleBtn.setAttribute('aria-pressed', String(playing));
-    musicStatusText.textContent = playing ? 'Reproduciendo vals' : 'Música en pausa';
+    musicStatusText.textContent = playing ? 'Reproduciendo música' : 'Música en pausa';
   }
 
   if (musicToggleBtn) {
@@ -409,9 +406,11 @@
     activePhotoIndex = (index + photos.length) % photos.length;
     const item = photos[activePhotoIndex];
     lbImg.src = item.src;
-    lbImg.alt = item.titulo;
-    lbTitle.textContent = item.titulo;
-    lbSub.textContent = item.subtitulo;
+    lbImg.alt = item.titulo || `Galería XV de Paulina · foto ${activePhotoIndex + 1}`;
+    lbTitle.textContent = item.titulo || '';
+    lbTitle.hidden = !item.titulo;
+    lbSub.textContent = item.subtitulo || '';
+    lbSub.hidden = !item.subtitulo;
     lbCounter.textContent = `${activePhotoIndex + 1} / ${photos.length}`;
   }
 
@@ -457,7 +456,11 @@
       btn.addEventListener('click', () => {
         const target = document.getElementById(btn.getAttribute('data-copy-target'));
         if (target) {
-          copyText(target.textContent, btn.getAttribute('data-copy-label') || 'Dato');
+          let value = target.textContent || '';
+          if (btn.getAttribute('data-copy-strip-spaces') === 'true') {
+            value = value.replace(/\s+/g, '');
+          }
+          copyText(value, btn.getAttribute('data-copy-label') || 'Dato');
         }
       });
     });
@@ -524,7 +527,7 @@
 
       if (!guestName) {
         nameInput.focus();
-        showToast('✦ Por favor escribe tu nombre completo o familia');
+        showToast('✦ Por favor escribe tu nombre completo');
         return;
       }
 

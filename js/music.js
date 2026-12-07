@@ -19,6 +19,10 @@
       this.schedulerId = null;
       this.stepIndex = 0;
 
+      if (this.config.usarAudioPersonalizado && this.config.archivoMp3) {
+        this.initAudioEl();
+      }
+
       // Notas de un vals original de caja de música en Re mayor / Si menor etéreo (3/4)
       // Frecuencias en Hz: melodía cristalina + acompañamiento suave de arpa
       this.sequence = [
@@ -55,8 +59,9 @@
     initAudioEl() {
       if (this.audioEl) return;
       this.audioEl = new Audio(this.config.archivoMp3);
+      this.audioEl.preload = 'metadata';
       this.audioEl.loop = true;
-      this.audioEl.volume = 0.5;
+      this.audioEl.volume = 0.65;
     }
 
     initSynth() {
