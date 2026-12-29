@@ -47,7 +47,7 @@ window.XV_CONFIG = {
   },
 
   imagenes: {
-    portada: 'assets/images/hero-pau-5237.jpg',
+    portada: 'assets/images/hero-pau-5304.jpg',
     retrato: 'assets/images/pau-sueno-cristal.jpg'
   },
 
@@ -67,7 +67,7 @@ window.XV_CONFIG = {
       etiqueta: 'Acompañada de mis madrinas',
       nombres: ['Berenice Paredes', 'Dulce Yedra']
     },
-    notaFamilia: 'Y con el cariño inmenso de mi familia y amigos, quienes hacen posible este cuento.'
+    notaFamilia: 'Y con el cariño inmenso de mi familia y amigos, quienes hacen posible este sueño.'
   },
 
   itinerario: {
