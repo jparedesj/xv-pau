@@ -1422,15 +1422,29 @@ body.invitation-opened .hero-stagger:nth-child(7) { transition-delay: 0.62s; }
 .court-group__names {
   list-style: none;
   display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.35rem 0.7rem;
 }
 
 .court-group__names li {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.7rem;
   font-family: var(--font-serif);
-  font-size: clamp(1.38rem, 2.3vw, 1.72rem);
-  font-weight: 500;
-  color: var(--night-royal);
+  font-size: clamp(1.18rem, 1.75vw, 1.56rem);
+  font-weight: 600;
+  color: #6344b0;
+  white-space: nowrap;
+}
+
+.court-group__names li:not(:last-child)::after {
+  content: '&';
+  font-style: italic;
+  font-weight: 400;
+  color: var(--lilac-royal);
 }
 
 .court-divider {
@@ -2665,6 +2679,15 @@ body.invitation-opened .hero-stagger:nth-child(7) { transition-delay: 0.62s; }
   .court-grid {
     grid-template-columns: 1fr;
     gap: 1.5rem;
+  }
+
+  .court-group__names {
+    gap: 0.3rem 0.55rem;
+  }
+
+  .court-group__names li {
+    gap: 0.55rem;
+    font-size: clamp(1.02rem, 4vw, 1.48rem);
   }
 
   .court-divider {
