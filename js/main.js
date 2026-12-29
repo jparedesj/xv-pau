@@ -479,38 +479,14 @@
   // --------------------------------------------------------------------------
   function setupRsvp() {
     const form = document.getElementById('rsvp-form');
-    const pillsWrap = document.getElementById('guest-pills');
-    const guestsGroup = document.getElementById('guests-count-group');
     const songGroup = document.getElementById('song-group');
     const dietGroup = document.getElementById('diet-group');
     const passView = document.getElementById('rsvp-pass-view');
     const editBtn = document.getElementById('edit-rsvp-btn');
-    if (!form || !pillsWrap) return;
-
-    let selectedGuests = 2;
-    const maxGuests = cfg.rsvp.maxInvitados || 5;
-
-    pillsWrap.innerHTML = '';
-    for (let i = 1; i <= maxGuests; i += 1) {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = `guest-pill${i === selectedGuests ? ' is-selected' : ''}`;
-      btn.textContent = String(i);
-      btn.setAttribute('aria-pressed', String(i === selectedGuests));
-      btn.addEventListener('click', () => {
-        selectedGuests = i;
-        pillsWrap.querySelectorAll('.guest-pill').forEach((p, idx) => {
-          const active = idx + 1 === selectedGuests;
-          p.classList.toggle('is-selected', active);
-          p.setAttribute('aria-pressed', String(active));
-        });
-      });
-      pillsWrap.appendChild(btn);
-    }
+    if (!form) return;
 
     function syncAttendanceFields() {
       const attending = form.querySelector('input[name="attending"]:checked')?.value === 'yes';
-      if (guestsGroup) guestsGroup.hidden = !attending;
       if (songGroup) songGroup.hidden = !attending;
       if (dietGroup) dietGroup.hidden = !attending;
     }
@@ -545,7 +521,7 @@
 
       document.getElementById('pass-guest-name').textContent = guestName;
       document.getElementById('pass-status-line').textContent = attending
-        ? `Asistencia confirmada · ${selectedGuests} ${selectedGuests === 1 ? 'pase' : 'pases'}`
+        ? 'Asistencia confirmada · ¡Te esperamos!'
         : 'Gracias por avisarnos · Te llevaremos en el corazón';
       document.getElementById('pass-code-id').textContent = `SELLO #XV-${cfg.quinceanera.apodo.toUpperCase()}-${codeNum}`;
 
@@ -562,7 +538,7 @@
         `✨ *Confirmación XV Años de ${cfg.quinceanera.nombreCompleto}* ✨`,
         `👤 *Invitado(s):* ${guestName}`,
         attending
-          ? `💎 *Asistencia:* ¡Sí, ahí estaremos! (${selectedGuests} ${selectedGuests === 1 ? 'persona' : 'personas'})`
+          ? '💎 *Asistencia:* ¡Sí, ahí estaremos!'
           : '🌙 *Asistencia:* Con mucha pena, no podremos asistir.'
       ];
       if (attending && song) lines.push(`🎵 *Canción sugerida:* ${song}`);

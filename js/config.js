@@ -73,7 +73,7 @@ window.XV_CONFIG = {
   itinerario: {
     eyebrow: 'Capítulo II · El Reloj Encantado',
     titulo: 'Itinerario de la Noche',
-    subtitulo: 'Celebraremos la misa y la fiesta en el mismo lugar mágico: Las Nubes Eventos, para disfrutar cada instante sin traslados.',
+    subtitulo: 'Celebraremos la misa y la fiesta en el mismo lugar mágico: Las Nubes Eventos, para disfrutar cada instante.',
     momentos: [
       {
         hora: '18:00 hrs',
@@ -143,7 +143,7 @@ window.XV_CONFIG = {
     eyebrow: 'Capítulo IV · Atelier Real',
     titulo: 'Código de Vestimenta',
     codigo: 'Etiqueta Rigurosa · Formal',
-    descripcion: 'Para armonizar con nuestra noche encantada, te invitamos a lucir un atuendo formal elegante que brille bajo la luz de la luna.',
+    descripcion: '',
     damas: {
       titulo: 'Damas',
       texto: 'Vestido largo de noche.'
