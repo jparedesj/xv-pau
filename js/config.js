@@ -78,21 +78,21 @@ window.XV_CONFIG = {
       {
         hora: '18:00 hrs',
         titulo: 'Ceremonia de Acción de Gracias',
-        lugar: 'Capilla Santo Niño de Praga · Las Nubes Eventos',
+        lugar: '',
         descripcion: '',
         icono: 'chapel'
       },
       {
         hora: '19:00 hrs',
         titulo: 'Inicio de la Recepción',
-        lugar: 'Salón Jardín · Las Nubes Eventos',
+        lugar: '',
         descripcion: '',
         icono: 'sparkle'
       },
       {
         hora: '19:30 hrs',
         titulo: 'Entrada y Vals',
-        lugar: 'Salón Jardín · Las Nubes Eventos',
+        lugar: '',
         descripcion: '',
         icono: 'crown'
       },

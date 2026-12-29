@@ -225,10 +225,33 @@ button {
 }
 
 .royal-crest--gate {
-  width: 126px;
-  height: 126px;
-  margin-bottom: 0.85rem;
-  filter: drop-shadow(0 0 22px rgba(197, 180, 246, 0.32));
+  width: 158px;
+  height: 158px;
+  margin-bottom: 1rem;
+}
+
+.royal-crest--seal {
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 50% 48%,
+    rgba(255, 255, 255, 0.98) 0%,
+    rgba(247, 241, 255, 0.95) 68%,
+    rgba(232, 220, 255, 0.88) 100%
+  );
+  border: 1.5px solid rgba(220, 208, 255, 0.6);
+  box-shadow:
+    0 0 36px rgba(197, 180, 246, 0.36),
+    0 12px 30px rgba(5, 3, 18, 0.45),
+    inset 0 1px 4px rgba(255, 255, 255, 0.9);
+  padding: 10px;
+}
+
+.royal-crest__seal-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 2px 6px rgba(45, 24, 92, 0.14));
 }
 
 .royal-crest svg {
@@ -1342,18 +1365,22 @@ body.invitation-opened .hero-stagger:nth-child(7) { transition-delay: 0.62s; }
   right: 6px;
   bottom: 24px;
   z-index: 2;
-  width: 68px;
-  height: 68px;
+  width: 88px;
+  height: 88px;
   border-radius: 50%;
-  background: linear-gradient(145deg, #1d1741 0%, #3d2e75 100%);
-  border: 2px solid #f7f4ff;
-  box-shadow: 0 12px 28px rgba(24, 18, 60, 0.32);
+  background: rgba(255, 255, 255, 0.96);
+  border: 1.5px solid rgba(154, 128, 238, 0.38);
+  padding: 6px;
+  box-shadow: 0 10px 26px rgba(34, 24, 79, 0.18);
   display: grid;
   place-items: center;
-  color: #ffffff;
-  font-family: var(--font-display);
-  font-size: 1.15rem;
-  letter-spacing: 0.08em;
+}
+
+.portrait-arch-frame__seal-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 .story-quote {
@@ -2418,6 +2445,25 @@ body.invitation-opened .hero-stagger:nth-child(7) { transition-delay: 0.62s; }
   color: #ffffff;
 }
 
+.royal-pass__seal {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(220, 208, 255, 0.55);
+  padding: 4px;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 16px rgba(197, 180, 246, 0.28);
+}
+
+.royal-pass__seal img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
 .royal-pass__guest {
   font-family: var(--font-script);
   font-size: clamp(2.4rem, 6vw, 3.2rem);
@@ -2497,9 +2543,9 @@ body.invitation-opened .hero-stagger:nth-child(7) { transition-delay: 0.62s; }
 }
 
 .royal-crest--footer {
-  width: 96px;
-  height: 96px;
-  margin-bottom: 1.4rem;
+  width: 146px;
+  height: 146px;
+  margin-bottom: 1.5rem;
 }
 
 .royal-crest__letters--sm .royal-crest__mono {
