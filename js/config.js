@@ -57,7 +57,7 @@ window.XV_CONFIG = {
     cita: '',
     parrafos: [
       'Hace quince años comenzó el cuento más hermoso de mi vida, rodeada del amor incondicional de mi familia y de personas extraordinarias que han llenado cada página de luz, risas y aprendizajes.',
-      'Hoy mi corazón late lleno de ilusión al celebrar esta nueva etapa. Nada haría esta noche más mágica que compartirla contigo bajo un cielo estrellado, donde cada abrazo y cada brindis quedarán guardados para siempre.'
+      'Hoy mi corazón late lleno de ilusión al celebrar esta nueva etapa. Nada haría esta noche más mágica que compartirla con ustedes.'
     ],
     padres: {
       etiqueta: 'Con la bendición de mis padres',
