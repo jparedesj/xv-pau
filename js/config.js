@@ -47,7 +47,7 @@ window.XV_CONFIG = {
   },
 
   imagenes: {
-    portada: 'assets/images/hero-pau-arco-frente.jpg',
+    portada: 'assets/images/hero-pau-arco-frente.jpg?v=3',
     retrato: 'assets/images/pau-sueno-cristal.jpg'
   },
 
