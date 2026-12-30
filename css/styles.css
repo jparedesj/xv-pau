@@ -2738,6 +2738,7 @@ body.invitation-opened .hero-stagger:nth-child(7) { transition-delay: 0.62s; }
 
   .court-divider {
     flex-direction: row;
+    justify-content: center;
     gap: 0.8rem;
   }
 
@@ -2745,6 +2746,7 @@ body.invitation-opened .hero-stagger:nth-child(7) { transition-delay: 0.62s; }
   .court-divider::after {
     width: 48px;
     height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(139, 115, 202, 0.45), transparent);
   }
 
   .venues-grid,
